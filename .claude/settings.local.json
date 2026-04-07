@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"C:\\\\Users\\\\fadel\\\\Desktop\\\\carrent-pro\\\\resources\"\" && echo \"---PUBLIC---\" && ls -la \"C:UsersfadelDesktopcarrent-propublic\"\")",
+      "Bash(php artisan:*)"
+    ]
+  }
+}
